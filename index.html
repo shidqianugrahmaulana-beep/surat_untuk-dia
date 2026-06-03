@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spesial Buat Kamu hehe 😁</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Quicksand:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --pink-dark: #ff4d6d;
+            --pink-main: #ff758f;
+            --pink-soft: #ffb3c1;
+            --bg-love: #fff0f3;
+            --amber-gold: #b45309;
+        }
+
+        * { box-sizing: border-box; }
+        body {
+            margin: 0; background: var(--bg-love);
+            font-family: 'Quicksand', sans-serif;
+            display: flex; justify-content: center; align-items: center;
+            height: 100vh; overflow: hidden;
+        }
+
+        /* Container & Page System */
+        .container {
+            width: 95%; max-width: 420px; height: 650px;
+            background: white; border-radius: 30px;
+            padding: 25px; box-shadow: 0 20px 50px rgba(255, 77, 109, 0.3);
+            text-align: center; position: relative; overflow-y: auto;
+        }
+
+        .page { display: none; animation: slideIn 0.5s ease-out; }
+        .page.active { display: block; }
+
+        @keyframes slideIn { from { transform: translateX(100%); opacity: 0; } to { transform: translateX(0); opacity: 1; } }
+
+        h1 { font-family: 'Dancing Script', cursive; color: var(--pink-dark); font-size: 2.2em; margin-bottom: 10px; margin-top: 5px; }
+        h2 { font-family: 'Dancing Script', cursive; color: var(--amber-gold); font-size: 1.8em; margin-top: 15px; margin-bottom: 5px; }
+        p { font-size: 0.95em; line-height: 1.5; color: #555; margin-bottom: 10px; }
+
+        .btn {
+            background: var(--pink-dark); color: white; border: none;
+            padding: 12px 20px; border-radius: 50px; cursor: pointer;
+            font-weight: bold; margin-top: 15px; width: 85%; transition: 0.3s;
+            display: inline-block; text-decoration: none;
+        }
+        .btn:hover { background: #c9184a; transform: scale(1.05); }
+
+        /* Fitur Timeline */
+        .timeline { text-align: left; margin: 20px 0; border-left: 2px solid var(--pink-soft); padding-left: 15px; }
+        .momen { margin-bottom: 15px; position: relative; font-size: 0.9em; }
+        .momen::before { content: '❤️'; position: absolute; left: -25px; background: white; font-size: 12px; }
+        .momen b { color: var(--pink-dark); display: block; }
+
+        /* Gallery Polaroid Section */
+        .gallery-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin: 20px 0; }
+        .gallery-grid .polaroid:nth-child(3) { grid-column: span 2; max-width: 180px; margin: 0 auto; }
+        
+        .polaroid {
+            background: white; padding: 8px; padding-bottom: 20px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15); border-radius: 4px;
+            transition: 0.3s; border: 1px solid #eee;
+        }
+        .polaroid img { width: 100%; aspect-ratio: 1/1; object-cover: cover; border-radius: 2px; }
+        .polaroid p { font-family: 'Dancing Script', cursive; font-size: 1.3em; color: #333; margin: 8px 0 0 0; }
+        .tilt-left { transform: rotate(-3deg); }
+        .tilt-right { transform: rotate(4deg); }
+        .polaroid:hover { transform: rotate(0deg) scale(1.05); z-index: 10; }
+
+        /* Mood Buttons */
+        .mood-btn { padding: 10px; border-radius: 10px; border: 1px solid var(--pink-soft); background: white; cursor: pointer; margin: 5px; font-size: 1.2em; }
+
+        /* Typewriter effect */
+        #typewriter { font-weight: bold; color: var(--pink-dark); min-height: 50px; margin: 15px 0; text-align: left; font-size: 0.95em; }
+
+        /* Floating Hearts */
+        .heart-fly { position: fixed; bottom: -10vh; color: var(--pink-soft); animation: fly 4s linear infinite; z-index: -1; }
+        @keyframes fly { to { transform: translateY(-110vh) rotate(360deg); opacity: 0; } }
+
+        .img-placeholder { width: 100%; border-radius: 20px; border: 4px solid var(--pink-soft); margin: 10px 0; }
+        .scroll-box { max-height: 250px; overflow-y: auto; padding-right: 5px; text-align: left; border-top: 1px solid #eee; border-bottom: 1px solid #eee; padding-top: 10px; }
+    </style>
+</head>
+<body>
+
+    <div id="heart-container"></div>
+
+    <div class="container">
+        
+        <!-- HALAMAN 1: Pembuka -->
+        <div class="page active" id="p1">
+            <h1>Halo saffana nabila kheiza</h1>
+            <p><b>Aku punya sesuatu yang panjang banget buat kamu. Siap mental ya?</b></p>
+            <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExOHIybHh6N3R1Znc2eGZ6ZzB6Z3Z6Z3Z6Z3Z6Z3Z6Z3Z6Z3Z6JmVwPXYxX2ludGVybmFsX2dpZl9ieV9pZCZjdD1n/c76IJLufpNwSULPk77/giphy.gif" class="img-placeholder" alt="Cute GIF">
+            <button class="btn" onclick="nextPage('p2')">Buka Pelan-Pelan 🧘</button>
+        </div>
+
+        <!-- HALAMAN 2: Perjalanan -->
+        <div class="page" id="p2">
+            <h1>Our Journey 🗓️</h1>
+            <div class="timeline">
+                <div class="momen"><b>Desember 2026</b> Pertama kali kita kenal dan aku deg-degan parah.</div>
+                <div class="momen"><b>januari 2026</b> Pertama kali jalan bareng (kamu cantik banget hari itu).</div>
+                <div class="momen"><b>Hingga Sekarang</b> Aku masih tetep jatuh cinta setiap hari.</div>
+            </div>
+            <button class="btn" onclick="nextPage('p3')">Lanjut: Momen Bahagia 🎓</button>
+        </div>
+
+        <!-- HALAMAN 3: Halaman Wisuda (BARU) -->
+        <div class="page" id="p3">
+            <h1>Happy Graduation! 🎓</h1>
+            <div class="scroll-box">
+                <p><b>Selamat atas kelulusanmu, saffana nabila kheiza!</b></p>
+                <p>Hari ini, toga dan senyum bahagiamu adalah bukti nyata dari semua perjuangan, air mata, dan malam-malam melelahkan yang berhasil kamu lalui. Aku benar-benar bangga melihatmu sampai di titik hebat ini.</p>
+                
+                <h2>Untuk Ayah & Bunda 🌸</h2>
+                <p style="font-size: 0.9em; italic: true; color: #666;">
+                    Keberhasilan hari ini tidak berdiri sendiri. Di balik selempang dan ijazahmu, ada doa-doa tulus tanpa putus yang Ayah dan Bunda langitkan di setiap sujud mereka. Terima kasih kepada Ayah dan Bunda yang telah mendidik, menjaga, dan menjadi support system terbaikmu hingga hari bersejarah ini tiba.
+                </p>
+            </div>
+            <button class="btn" onclick="nextPage('p4')">Lihat Foto Kita 📸</button>
+        </div>
+
+        <!-- HALAMAN 4: Galeri Foto Polaroid (BARU) -->
+        <div class="page" id="p4">
+            <h1>Memory Lane 📸</h1>
+            <p>Beberapa potongan cerita manis yang selalu aku simpan rapi di ingatan:</p>
+            
+            <div class="gallery-grid">
+                <!-- Foto 1 (Miring Kiri) -->
+                <div class="polaroid tilt-left">
+                    <!-- ⚠️ GANTI LINK DI SRC DENGAN FOTO KAMU -->
+                    <img src="img/710278943_882610640756463_8832523508183141345_n.jpg" alt="Foto 1">
+                    <p>Awal Cerita</p>
+                </div>
+                
+                <!-- Foto 2 (Miring Kanan) -->
+                <div class="polaroid tilt-right">
+                    <!-- ⚠️ GANTI LINK DI SRC DENGAN FOTO KAMU -->
+                    <img src="img/709445461_1747233046136413_6618584019602824091_n.jpg" alt="Foto 2">
+                    <p>Senyummu</p>
+                </div>
+
+                <div class="polaroid">
+                    <img src="img/712463352_2159072047968414_2314651407830328336_n_.jpg" 
+                    style="width: 100%; height: 220px; object-fit: cover; border-radius: 2px;" 
+                    alt="Foto 3">
+                    <p>Hari Ini 🎓</p>
+                </div>
+            </div>
+            
+            <button class="btn" onclick="nextPage('p5')">Buka Surat Rahasia 👉</button>
+        </div>
+
+        <!-- HALAMAN 5: Surat Rahasia (Typewriter) -->
+        <div class="page" id="p5">
+            <h1>A Letter For You ✉️</h1>
+            <div id="typewriter"></div>
+            <button id="btn-typewriter" class="btn" onclick="startTypewriter()">Baca Suratnya</button>
+            <button class="btn" id="next-p5" onclick="nextPage('p6')" style="display:none">Lanjut Lagi 👉</button>
+        </div>
+
+        <!-- HALAMAN 6: Mood Tracker -->
+        <div class="page" id="p6">
+            <h1>Gimana Perasaanmu? 😊</h1>
+            <p>Klik salah satu sesuai suasana hati kamu sekarang ya:</p>
+            <button class="mood-btn" onclick="moodRes('sedih')">😢</button>
+            <button class="mood-btn" onclick="moodRes('senang')">🥰</button>
+            <button class="mood-btn" onclick="moodRes('kangen')">🥺</button>
+            <div id="mood-text" style="margin-top: 15px; font-weight: bold; color: var(--pink-dark);"></div>
+            <button class="btn" onclick="nextPage('p7')">Ke Bagian Akhir ✨</button>
+        </div>
+
+       <!-- HALAMAN 7: Penutup (Versi YouTube) -->
+        <div class="page" id="p7">
+            <h1>yeyyy masih dibaca smpe sini ni?</h1>
+            <p>Makasih ya udah mau baca sampai sejauh hehe...</p>
+            
+           <div style="background: var(--bg-love); padding: 15px; border-radius: 15px; margin: 15px 0; text-align: center;">
+    <p style="font-size: 0.8em; margin: 0 0 8px 0; font-weight: bold; color: var(--pink-dark);">🎵 Lagu Favorit Kita:</p>
+    
+    <iframe width="100%" height="80" src="https://www.youtube.com/embed/413xi0fC8hg?si=guHCW_p9vA7jDpI title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="border-radius: 10px; margin-bottom: 8px;"></iframe>
+    
+    <a href="https://www.youtube.com/watch?v=413xi0fC8hg" target="_blank" style="font-size: 0.75em; color: var(--pink-dark); text-decoration: underline; font-weight: bold; display: block; margin-top: 5px;">
+        👉 Gak bisa diputar? Klik di sini untuk buka di YouTube 👈
+    </a>
+</div>
+
+         <button class="btn" onclick="location.href='https:/api.whatsapp.com/send?phone=087810-290097&text=Makasih%20ya%20sayang%2C%20aku%20udah%20baca%20web%20wisudanya%20%E2%9D%A4%EF%B8%8F'">Kirim Pesan ke Aku 💌</button>
+          <button class="btn" style="background: #333;" onclick="resetAllPages()">Ulangi Dari Awal</button>
+        </div>
+    </div>
+
+    <script>
+        function nextPage(id) {
+            document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+            const next = document.getElementById(id);
+            next.classList.add('active');
+            
+            // Logika tombol typewriter di halaman p5
+            if(id === 'p5') {
+                document.getElementById('btn-typewriter').style.display = 'inline-block';
+                document.getElementById('next-p5').style.display = 'none';
+            }
+        }
+
+        // Typewriter Effect
+        const message = "Sayang, aku cuma mau bilang makasih ya udah jadi orang paling sabar hadapin aku. Selamat atas gelar barunya, jalannya masih panjang tapi aku bakal selalu ada di belakang kamu buat nemenin dan dukung kamu. I love you to the moon and back! ❤️";
+        let i = 0;
+        
+        function startTypewriter() {
+            document.getElementById('btn-typewriter').style.display = 'none';
+            document.getElementById("typewriter").innerHTML = ""; // Reset jika diulang
+            i = 0;
+            
+            function type() {
+                if (i < message.length) {
+                    document.getElementById("typewriter").innerHTML += message.charAt(i);
+                    i++;
+                    setTimeout(type, 50);
+                } else {
+                    document.getElementById('next-p5').style.display = 'inline-block';
+                }
+            }
+            type();
+        }
+
+        // Reset system biar pas diulang ketikannya gak error
+        function resetAllPages() {
+            document.getElementById("typewriter").innerHTML = "";
+            nextPage('p1');
+        }
+
+        // Mood Response
+        function moodRes(mood) {
+            const el = document.getElementById('mood-text');
+            if(mood === 'sedih') el.innerHTML = "Jangan sedih ya, ada aku di sini buat peluk kamu! ❤️";
+            if(mood === 'senang') el.innerHTML = "Yeay! Ikut seneng kalau kamu seneng. Love you! 🥰";
+            if(mood === 'kangen') el.innerHTML = "Samaaa, aku juga kangen banget!, sabar ya kita pasti akan ketemu lagi kok 🥺";
+        }
+
+        // Floating Hearts Generator
+        setInterval(() => {
+            const heartContainer = document.getElementById('heart-container');
+            if (heartContainer) {
+                const heart = document.createElement('div');
+                heart.className = 'heart-fly';
+                heart.innerHTML = '❤️';
+                heart.style.left = Math.random() * 100 + 'vw';
+                heart.style.fontSize = Math.random() * 20 + 10 + 'px';
+                heartContainer.appendChild(heart);
+                setTimeout(() => heart.remove(), 4000);
+            }
+        }, 300);
+    </script>
+</body>
+</html>
